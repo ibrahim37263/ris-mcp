@@ -125,15 +125,27 @@ tests/
 
 Genauer erklärt in [ERKLAERUNG.md](ERKLAERUNG.md).
 
-## Quellen und Lizenzen
+## Datenquelle und Lizenz
 
-- **Daten:** Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt Österreich,
-  <https://www.ris.bka.gv.at>, über die Open-Government-Data-Schnittstelle
-  <https://data.bka.gv.at/ris/api/v2.6/>. Lizenz:
-  [Creative Commons Namensnennung 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de).
-  Das gilt auch für die gespeicherten Testdateien in `tests/fixtures/`.
+**Code:** MIT-Lizenz, siehe [LICENSE](LICENSE). Die MIT-Lizenz gilt **nur für den Programmcode**.
+
+**Rechtsdaten:** Alle Gesetzestexte und Metadaten, die der Server liefert, stammen aus dem
+Rechtsinformationssystem des Bundes (RIS). Das gilt auch für die gespeicherten Testdateien in
+`tests/fixtures/`. Sie stehen nicht unter MIT, sondern unter
+[Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de).
+
+Quellenangabe:
+
+> Quelle: Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt Österreich,
+> <https://www.ris.bka.gv.at>, abgerufen über die Open-Government-Data-Schnittstelle
+> <https://data.bka.gv.at/ris/api/v2.6/>. Lizenz: CC BY 4.0.
+
+Änderungen an den Daten: Der Server nimmt aus dem RIS-XML nur den eigentlichen Gesetzestext
+und lässt Kopf- und Fußzeilen, Layoutangaben und Metadaten weg. Der Wortlaut selbst wird nicht
+verändert. Die Quellenangabe steht auch in jeder Antwort des Servers.
+
+Weitere Quellen:
 - **Dokumentation:** „OGD-RIS API Handbuch V2.6“ des Bundeskanzleramts.
-- **Code:** MIT-Lizenz, siehe [LICENSE](LICENSE).
 - **MCP:** offizielles [Python-SDK](https://github.com/modelcontextprotocol/python-sdk).
 
 ## Wie es entstanden ist
