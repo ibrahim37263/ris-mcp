@@ -31,7 +31,7 @@ Optional kann man mit `fassung_vom="2010-01-01"` auch frühere Fassungen abfrage
 Du brauchst [uv](https://docs.astral.sh/uv/) (installiert Python und die Pakete automatisch).
 
 ```bash
-git clone https://github.com/DEIN-NAME/ris-mcp.git
+git clone https://github.com/ibrahim37263/ris-mcp.git
 cd ris-mcp
 uv sync
 ```
